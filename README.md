@@ -11,7 +11,9 @@ A low-cost, passive 2.400–2.525 GHz RF activity scanner built with an **ESP826
 ### 1. 2.4 GHz ISM Band & PLL Channel Stepping
 The nRF24L01+ transceiver synthesizes carrier frequencies across 126 discrete channels using an internal Phase-Locked Loop (PLL):
 
-$$f_{\text{RF}} = 2400 + \text{RF\_CH} \quad (\text{MHz}), \quad \text{RF\_CH} \in [0, 125]$$
+```math
+f_{\mathrm{RF}} = 2400 + \mathrm{RF\_CH}\ (\mathrm{MHz}), \quad \mathrm{RF\_CH} \in [0, 125]
+```
 
 Each channel has a 1 MHz step size. When switching channels, the receiver requires a short PLL settling time (~130 µs) before sampling is valid.
 
